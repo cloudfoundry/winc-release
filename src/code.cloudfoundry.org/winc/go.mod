@@ -3,8 +3,8 @@ module code.cloudfoundry.org/winc
 go 1.26.11
 
 require (
-	code.cloudfoundry.org/credhub-cli v0.0.0-20261123140128-302644006641
-	code.cloudfoundry.org/filelock v0.90.0
+	code.cloudfoundry.org/credhub-cli v0.0.0-20261130140132-ca14967882f3
+	code.cloudfoundry.org/filelock v0.91.0
 	code.cloudfoundry.org/localip v0.99.0
 	github.com/Microsoft/hcsshim v0.15.0
 	github.com/blang/semver v3.5.1+incompatible
@@ -12,7 +12,7 @@ require (
 	github.com/hectane/go-acl v1.0.0
 	github.com/miekg/dns v1.1.73
 	github.com/mitchellh/go-ps v1.0.0
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/opencontainers/runtime-spec v1.3.0
 	github.com/opencontainers/runtime-tools v0.9.1-0.20221107090550-2e043c6bd626
@@ -25,7 +25,7 @@ require (
 )
 
 require (
-	cyphar.com/go-pathrs v0.2.6 // indirect
+	cyphar.com/go-pathrs v0.2.7 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/Microsoft/go-winio v0.6.4 // indirect
 	github.com/blang/semver/v4 v4.0.0 // indirect
