@@ -1,7 +1,7 @@
-# code.cloudfoundry.org/filelock v0.90.0
+# code.cloudfoundry.org/filelock v0.91.0
 ## explicit; go 1.26.0
 code.cloudfoundry.org/filelock
-# code.cloudfoundry.org/groot v0.134.0
+# code.cloudfoundry.org/groot v0.135.0
 ## explicit; go 1.26.0
 code.cloudfoundry.org/groot
 code.cloudfoundry.org/groot/fetcher/filefetcher
@@ -9,7 +9,7 @@ code.cloudfoundry.org/groot/fetcher/layerfetcher
 code.cloudfoundry.org/groot/fetcher/layerfetcher/source
 code.cloudfoundry.org/groot/imagepuller
 code.cloudfoundry.org/groot/imagepuller/ondemand
-# code.cloudfoundry.org/hydrator v0.114.0
+# code.cloudfoundry.org/hydrator v0.115.0
 ## explicit; go 1.27.0
 code.cloudfoundry.org/hydrator/compress
 code.cloudfoundry.org/hydrator/downloader
@@ -175,13 +175,13 @@ github.com/gorilla/mux
 # github.com/moby/sys/capability v0.5.0
 ## explicit; go 1.24
 github.com/moby/sys/capability
-# github.com/moby/sys/mountinfo v0.7.3
+# github.com/moby/sys/mountinfo v0.7.4
 ## explicit; go 1.18
 github.com/moby/sys/mountinfo
 # github.com/moby/sys/user v0.5.1
 ## explicit; go 1.24
 github.com/moby/sys/user
-# github.com/onsi/ginkgo/v2 v2.34.0
+# github.com/onsi/ginkgo/v2 v2.35.0
 ## explicit; go 1.25.0
 github.com/onsi/ginkgo/v2
 github.com/onsi/ginkgo/v2/config
