@@ -1,0 +1,106 @@
+name: winc
+version: 2.85.0
+commit_hash: 25aaeaf1
+uncommitted_changes: false
+jobs:
+- name: ccg-plugin
+  version: 5085944189dc262ff9768983b61593963c91b8d19c1bc971f3b31da582fbbb44
+  fingerprint: 5085944189dc262ff9768983b61593963c91b8d19c1bc971f3b31da582fbbb44
+  sha1: sha256:f6cd44c06da73b5e7dbc77ac6648ef7bdbd9f19f849a4590ecf42343170d53d6
+  packages:
+  - ccg-plugin
+- name: groot
+  version: 23c3291e9ef562c16135efebd2ec580f95775436d2403cb64eec7aad5ed4399f
+  fingerprint: 23c3291e9ef562c16135efebd2ec580f95775436d2403cb64eec7aad5ed4399f
+  sha1: sha256:3a86ffd6a27054768b7277e838d6d464700c2ebd294a1a79a3c4cbc920d1b1db
+  packages:
+  - groot
+  - cert-injector
+  - diff-exporter
+  - certsplitter-fs
+- name: winc
+  version: 9830dcc92c9420a6b7af8efe4fde34489567fbcb5e51e0eac84c169204407661
+  fingerprint: 9830dcc92c9420a6b7af8efe4fde34489567fbcb5e51e0eac84c169204407661
+  sha1: sha256:f4da395e3f33bd97e2a6b64de66fef7d88a39c43cc531970bbde1c164661792e
+  packages:
+  - nstar
+  - winc
+- name: winc-network-hns-acls
+  version: ff558c74576bea009a65cf4e1ee73c3508e8c0ba65277b48e442d74e5d333ddd
+  fingerprint: ff558c74576bea009a65cf4e1ee73c3508e8c0ba65277b48e442d74e5d333ddd
+  sha1: sha256:2dfb71755a448c86332a58fa2c67a97b5f99562c35b508154aaa645dd9fcf989
+  packages:
+  - winc-network-hns-acls
+packages:
+- name: 7zip
+  version: dd63118804d313c2b2eff4bf33bf25859ab492c53c2c0d758ec22ee54a552fba
+  fingerprint: dd63118804d313c2b2eff4bf33bf25859ab492c53c2c0d758ec22ee54a552fba
+  sha1: sha256:d5ac85d6931c5d0ef1e4b9a57176e40ea3325fb6faea65867ba7bcc2bccc6455
+  dependencies: []
+- name: ccg-plugin
+  version: 7137fc033f23942a8b4d0c85d9b716c1d5f9bf1e8f9dbc167a97b891cd9fa714
+  fingerprint: 7137fc033f23942a8b4d0c85d9b716c1d5f9bf1e8f9dbc167a97b891cd9fa714
+  sha1: sha256:4e72ef58dbdf0f49c71c2482742dde6013fe7ba7e986baf9c72ff960ce179c9b
+  dependencies: []
+- name: cert-injector
+  version: d3a2c6e7dd59667c0838685a4e497ffeeb096e558cb7830da60a0f63bab31ab6
+  fingerprint: d3a2c6e7dd59667c0838685a4e497ffeeb096e558cb7830da60a0f63bab31ab6
+  sha1: sha256:e04353f6dcdfa11728404bc52fa5814a5d4756ec6b98d4091a6ab0d490472aff
+  dependencies:
+  - golang-1.27-windows
+- name: certsplitter-fs
+  version: 352420696cb89b383036588cd78be463cefdbe0a066a80d013439bf84bfb4f05
+  fingerprint: 352420696cb89b383036588cd78be463cefdbe0a066a80d013439bf84bfb4f05
+  sha1: sha256:147414f5d0231c9cb65e5a177523aebc6b978dc4289cebd427b03b7b17876a08
+  dependencies:
+  - golang-1.27-windows
+- name: diff-exporter
+  version: 4a769aeb6f3ac8c7b5be1f97c5a9293d8f26b435d37c5d396db5407ea8c1d100
+  fingerprint: 4a769aeb6f3ac8c7b5be1f97c5a9293d8f26b435d37c5d396db5407ea8c1d100
+  sha1: sha256:317a0949febf3551b599ae50deee3fa067784d079cba43c76a7209582c54205a
+  dependencies:
+  - golang-1.27-windows
+  - mingw
+- name: golang-1.27-windows
+  version: 08a0224079aa0d2d3d4a21ffd6359b076dadb3f676473ff9645f43aa6b613f60
+  fingerprint: 08a0224079aa0d2d3d4a21ffd6359b076dadb3f676473ff9645f43aa6b613f60
+  sha1: sha256:510d909a59b3902e91c143d249fd9d611141f4b89b15a80e020c4bae9458a369
+  dependencies: []
+- name: groot
+  version: fad20b9cb82dd8d7409a0360e9d2158d1887b2cd21f19f1c2de7b3f171e04e8a
+  fingerprint: fad20b9cb82dd8d7409a0360e9d2158d1887b2cd21f19f1c2de7b3f171e04e8a
+  sha1: sha256:89efe3ce87b4df4d65398cc261eebe6b3b09bcdb3ae5ca22923eab66a6f9cd5a
+  dependencies:
+  - golang-1.27-windows
+  - mingw
+- name: mingw
+  version: 7f21feb7c1990db0423812c988b125e855b1adaf216ddde05257a1527b8c444b
+  fingerprint: 7f21feb7c1990db0423812c988b125e855b1adaf216ddde05257a1527b8c444b
+  sha1: sha256:ea8b0ccf0f07f29e1269277ad63d80fbee138d2a767a911c367eb6a6f8c2d4a5
+  dependencies:
+  - 7zip
+- name: nstar
+  version: 289f0943f8937c576065eb2c6434090efbb265866617152168e59019cd92602f
+  fingerprint: 289f0943f8937c576065eb2c6434090efbb265866617152168e59019cd92602f
+  sha1: sha256:6ef5746fca86ac4121a56e6954d4f60793a87d5d065b035b76bffdce409bccee
+  dependencies:
+  - golang-1.27-windows
+- name: winc
+  version: f1646cd21c43641c834d6734aedecee2e9237bb4e2335fd6342a647318279c37
+  fingerprint: f1646cd21c43641c834d6734aedecee2e9237bb4e2335fd6342a647318279c37
+  sha1: sha256:2a98b7c98c3408fc17678d26ef08e260d8a84e28320466243cdeff30d37decbd
+  dependencies:
+  - golang-1.27-windows
+  - mingw
+- name: winc-network-hns-acls
+  version: 982ad8fcd185b5496eb8c8f19549ac4d4b9d79a2728d81ce46ec7218b0b6497f
+  fingerprint: 982ad8fcd185b5496eb8c8f19549ac4d4b9d79a2728d81ce46ec7218b0b6497f
+  sha1: sha256:5565f429886f089650c5e2c14874094a67f1a6a69536040b8f0844c96adb55e0
+  dependencies:
+  - golang-1.27-windows
+  - mingw
+license:
+  version: 5f967b3ffa90c0443b588f6a5a93c0742e453c9f7b08c687434b378d85d32b90
+  fingerprint: 5f967b3ffa90c0443b588f6a5a93c0742e453c9f7b08c687434b378d85d32b90
+  sha1: sha256:f66762a8842dbbec1812e0f381984cdc93448ad904e61db6fa77ade6afb60d60
+no_compression: false

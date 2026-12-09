@@ -239,6 +239,10 @@ builds:
     version: cfaef7c95135c9ec6aad303fb0133b077e1ad044009c87e50a4d1958e8b83e29
     blobstore_id: c1ab7ba9-58d2-43e6-477e-e9827b5fdbf2
     sha1: sha256:0e7e00874a3dd86b094943a0dc70980c6afbe3b97eced07ac7bea3741c77ee1f
+  d3a2c6e7dd59667c0838685a4e497ffeeb096e558cb7830da60a0f63bab31ab6:
+    version: d3a2c6e7dd59667c0838685a4e497ffeeb096e558cb7830da60a0f63bab31ab6
+    blobstore_id: dc99047d-d428-48ef-7281-2835d78b7d0e
+    sha1: sha256:e04353f6dcdfa11728404bc52fa5814a5d4756ec6b98d4091a6ab0d490472aff
   d54866e87dc0a27483ec91267ebba15dfcf9eda4b48cfed2c4485cbf300befee:
     version: d54866e87dc0a27483ec91267ebba15dfcf9eda4b48cfed2c4485cbf300befee
     blobstore_id: be10f1d0-b7ff-4ca7-4c5e-a3e3ec1e0de4
