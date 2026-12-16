@@ -127,6 +127,7 @@ files:
   - code.cloudfoundry.org/groot-windows/vendor/github.com/gorilla/mux/Makefile # gosub
   - code.cloudfoundry.org/groot-windows/vendor/github.com/moby/sys/capability/*.go # gosub
   - code.cloudfoundry.org/groot-windows/vendor/github.com/moby/sys/mountinfo/*.go # gosub
+  - code.cloudfoundry.org/groot-windows/vendor/github.com/moby/sys/mountinfo/internal/sys/*.go # gosub
   - code.cloudfoundry.org/groot-windows/vendor/github.com/moby/sys/user/*.go # gosub
   - code.cloudfoundry.org/groot-windows/vendor/github.com/opencontainers/go-digest/*.go # gosub
   - code.cloudfoundry.org/groot-windows/vendor/github.com/opencontainers/image-spec/specs-go/*.go # gosub
