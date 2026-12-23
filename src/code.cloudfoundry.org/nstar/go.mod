@@ -4,8 +4,8 @@ go 1.26.7
 
 require (
 	github.com/hectane/go-acl v1.0.0
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/ginkgo/v2 v2.40.1
+	github.com/onsi/gomega v1.47.3
 	golang.org/x/sys v0.51.0
 )
 
