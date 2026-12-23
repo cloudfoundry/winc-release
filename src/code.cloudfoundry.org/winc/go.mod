@@ -3,17 +3,17 @@ module code.cloudfoundry.org/winc
 go 1.26.12
 
 require (
-	code.cloudfoundry.org/credhub-cli v0.0.0-20261214140243-0105f3e324cb
-	code.cloudfoundry.org/filelock v0.93.0
-	code.cloudfoundry.org/localip v0.101.0
+	code.cloudfoundry.org/credhub-cli v0.0.0-20261221140156-0042ed780c1a
+	code.cloudfoundry.org/filelock v0.94.0
+	code.cloudfoundry.org/localip v0.102.0
 	github.com/Microsoft/hcsshim v0.15.0
 	github.com/blang/semver v3.5.1+incompatible
 	github.com/hashicorp/go-multierror v1.1.1
 	github.com/hectane/go-acl v1.0.0
 	github.com/miekg/dns v1.1.74
 	github.com/mitchellh/go-ps v1.0.0
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/ginkgo/v2 v2.40.1
+	github.com/onsi/gomega v1.47.3
 	github.com/opencontainers/runtime-spec v1.3.0
 	github.com/opencontainers/runtime-tools v0.9.1-0.20221107090550-2e043c6bd626
 	github.com/pkg/errors v0.9.1
@@ -31,7 +31,7 @@ require (
 	github.com/blang/semver/v4 v4.0.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851 // indirect
-	github.com/cloudfoundry/socks5-proxy v0.2.200 // indirect
+	github.com/cloudfoundry/socks5-proxy v0.2.201 // indirect
 	github.com/containerd/cgroups/v3 v3.1.3 // indirect
 	github.com/cpuguy83/go-md2man/v2 v2.0.7 // indirect
 	github.com/cyphar/filepath-securejoin v0.7.0 // indirect
