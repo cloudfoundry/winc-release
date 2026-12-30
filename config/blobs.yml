@@ -1,7 +1,7 @@
-7zip/7z2606.msi:
-  size: 1569792
-  object_id: 7ec1f1d4-7855-461f-7462-99f35a4450b0
-  sha: sha256:1b3694f6f1449fb5ee98cbdae5b3dcce4a86e7f4929e8543dc28b89b55b89187
+7zip/7z2607.msi:
+  size: 1574912
+  object_id: fe189430-316a-4073-7525-34e14b733fa3
+  sha: sha256:003ecddbc16b91045c670c18fd1f1653b9f4e53d9b5eebb10e4c25f41aae8986
 mingw/x86_64-16.2.0-release-posix-seh-ucrt-rt_v14-rev1.7z:
   size: 107890935
   object_id: 7f61da54-0db5-4fe2-7751-e4be72adcb7a
